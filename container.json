@@ -1,0 +1,10 @@
+[
+  {
+    "Description": "MyubuntuOVA",
+    "Format": "ova",
+    "UserBucket": {
+        "S3Bucket": "reya-migration-bktt",
+        "S3Key": "App-ubuntu-Serve.ova"
+    }
+  }
+]
