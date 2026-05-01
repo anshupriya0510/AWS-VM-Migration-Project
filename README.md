@@ -76,7 +76,12 @@ On-Premises / Laptop VM
 
 ---
 <img width="1920" height="856" alt="Screenshot 2026-05-01 140451" src="https://github.com/user-attachments/assets/7e9f9878-b185-4a9a-a934-1a0df4d3b352" />
+<img width="1920" height="859" alt="Screenshot 2026-05-01 140702" src="https://github.com/user-attachments/assets/8170625d-f14e-4b82-be6d-2fa09cb903fe" />
+<img width="1920" height="1020" alt="Screenshot 2026-05-01 140747" src="https://github.com/user-attachments/assets/0d883897-d2a4-42a9-abdd-12e3046a0b5b" />
+<img width="1920" height="1020" alt="Screenshot 2026-05-01 140337" src="https://github.com/user-attachments/assets/e780865c-bf22-45c7-906f-5b01b61ab490" />
+<img width="1920" height="856" alt="Screenshot 2026-05-01 140600" src="https://github.com/user-attachments/assets/3ecddf0c-b9a2-4432-8b69-8cfd0ab02269" />
 
 
-(Add your migration diagram screenshot here)
+
+
  
